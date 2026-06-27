@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Order summary card for an annual music subscription plan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Frontend Mentor | Order summary card</title>
+</head>
+<body>
+  <main class="page-shell">
+    <article class="order-card" aria-labelledby="order-title">
+      <img
+        class="order-card__hero"
+        src="./images/illustration-hero.svg"
+        alt="Person dancing while listening to music"
+      >
+
+      <div class="order-card__content">
+        <h1 id="order-title">Order Summary</h1>
+
+        <p class="order-card__description">
+          You can now listen to millions of songs, audiobooks, and podcasts on any
+          device anywhere you like!
+        </p>
+
+        <section class="plan" aria-label="Selected plan">
+          <img class="plan__icon" src="./images/icon-music.svg" alt="" aria-hidden="true">
+
+          <div class="plan__details">
+            <h2>Annual Plan</h2>
+            <p>$59.99/year</p>
+          </div>
+
+          <a class="plan__change" href="#">Change</a>
+        </section>
+
+        <a class="payment-button" href="#">Proceed to Payment</a>
+        <a class="cancel-link" href="#">Cancel Order</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="attribution" aria-label="Challenge attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Neuro Whirl</a>.
+  </footer>
+</body>
+</html>
